@@ -43,6 +43,18 @@ I built a Python arrangement assistant for the moment when I have a key and a mo
 
 [CounterTone project notes on my portfolio](https://udbhav-deva.github.io/#work)
 
+## 🛠️ Tech stack
+
+| Area | Technologies and skills |
+| --- | --- |
+| Languages | Python, Java, JavaScript, SQL, Dart |
+| Web and apps | HTML5, CSS3, Flutter, Streamlit |
+| Machine learning and vision | scikit-learn, TensorFlow, Keras, OpenCV · deep learning, neural networks, CNNs |
+| Data and visualization | pandas, NumPy, Matplotlib · data preprocessing, feature engineering, exploratory data analysis |
+| Generative AI | LangChain, Groq API · LLM fundamentals, prompt engineering, retrieval-augmented generation (RAG), API integration |
+| Databases | MySQL, SQLite, relational database design |
+| Developer tools and fundamentals | Git, GitHub, VS Code · data structures and algorithms, object-oriented programming |
+
 ## 🐍 Contribution snake
 
 <div align="center">
