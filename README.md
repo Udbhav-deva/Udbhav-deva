@@ -45,15 +45,45 @@ I built a Python arrangement assistant for the moment when I have a key and a mo
 
 ## 🛠️ Tech stack
 
-| Area | Technologies and skills |
-| --- | --- |
-| Languages | Python, Java, JavaScript, SQL, Dart |
-| Web and apps | HTML5, CSS3, Flutter, Streamlit |
-| Machine learning and vision | scikit-learn, TensorFlow, Keras, OpenCV · deep learning, neural networks, CNNs |
-| Data and visualization | pandas, NumPy, Matplotlib · data preprocessing, feature engineering, exploratory data analysis |
-| Generative AI | LangChain, Groq API · LLM fundamentals, prompt engineering, retrieval-augmented generation (RAG), API integration |
-| Databases | MySQL, SQLite, relational database design |
-| Developer tools and fundamentals | Git, GitHub, VS Code · data structures and algorithms, object-oriented programming |
+**Languages & apps**
+
+<p>
+  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/python.svg" alt="Python" height="42"></a>
+  <a href="https://dev.java/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/java.svg" alt="Java" height="42"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/javascript.svg" alt="JavaScript" height="42"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/html5.svg" alt="HTML5" height="42"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/css3.svg" alt="CSS3" height="42"></a>
+  <a href="https://dart.dev/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/dart.svg" alt="Dart" height="42"></a>
+  <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/flutter.svg" alt="Flutter" height="42"></a>
+  <a href="https://streamlit.io/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/streamlit.svg" alt="Streamlit" height="42"></a>
+</p>
+
+**Machine learning & data**
+
+<p>
+  <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/tensorflow.svg" alt="TensorFlow" height="42"></a>
+  <a href="https://keras.io/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/keras.svg" alt="Keras" height="42"></a>
+  <a href="https://scikit-learn.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/scikitlearn.svg" alt="scikit-learn" height="42"></a>
+  <a href="https://opencv.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/opencv.svg" alt="OpenCV" height="42"></a>
+  <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/numpy.svg" alt="NumPy" height="42"></a>
+  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/pandas.svg" alt="pandas" height="42"></a>
+  <a href="https://matplotlib.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/matplotlib.svg" alt="Matplotlib" height="42"></a>
+</p>
+
+**Generative AI, databases & tools**
+
+<p>
+  <a href="https://www.langchain.com/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/langchain.svg" alt="LangChain" height="42"></a>
+  <a href="https://console.groq.com/docs/overview"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/groq.svg" alt="Groq API" height="42"></a>
+  <a href="https://www.sqlite.org/lang.html"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/sql.svg" alt="SQL" height="42"></a>
+  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/mysql.svg" alt="MySQL" height="42"></a>
+  <a href="https://www.sqlite.org/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/sqlite.svg" alt="SQLite" height="42"></a>
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/git.svg" alt="Git" height="42"></a>
+  <a href="https://github.com/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/github.svg" alt="GitHub" height="42"></a>
+  <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/main/assets/tech-stack/vscode.svg" alt="VS Code" height="42"></a>
+</p>
+
+**Methods and fundamentals** · LLM fundamentals, prompt engineering, RAG, API integration, neural networks and CNNs, data preprocessing, feature engineering, exploratory data analysis, relational database design, DSA, and OOP.
 
 ## 🐍 Contribution snake
 
