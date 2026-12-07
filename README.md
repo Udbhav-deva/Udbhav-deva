@@ -9,7 +9,7 @@
 <br/><br/>
 
 <a href="https://udbhav-deva.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-8957e5?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://udbhav-deva.github.io/Gen-AI/">
   <img src="https://img.shields.io/badge/Gen%20AI%20Notes-1f6feb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Gen AI Notes" />
@@ -38,9 +38,9 @@ I'm a student who enjoys learning by building. I'm currently exploring artificia
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Machine%20Learning-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/Generative%20AI-0d1117?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0d1117?style=flat-square&logo=leetcode&logoColor=FFA116" />
+<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Generative%20AI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Generative AI" />
+<img src="https://img.shields.io/badge/DSA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="DSA" />
 
 </div>
 
@@ -51,9 +51,23 @@ I'm a student who enjoys learning by building. I'm currently exploring artificia
 | Project | What it does | Stack |
 |---|---|---|
 | [**Smart Campus Nav**](https://github.com/Udbhav-deva/Smart-Campus-Nav-Prototype) | A campus navigation prototype that helps newcomers find their way around the university | Dart, Flutter |
-| [**Countertone**](https://github.com/Udbhav-deva/REPO-NAME) | An AI-assisted MIDI generator for melodies | Python |
+| [**Countertone**](https://github.com/Udbhav-deva/REPO-NAME) | An AI-assisted MIDI generator that produces per-instrument and combined MIDI files | Python |
+| [**Flaunt**](https://github.com/Udbhav-deva/Flaunt) | A music player in development | — |
+| [**community-git**](https://github.com/Udbhav-deva/community-git) | Add a one-line description | — |
+| [**NeetCode Submissions**](https://github.com/Udbhav-deva/neetcode-submissions) | My NeetCode problem solutions | Java |
 
 > More projects coming soon. 🔧
+
+<br/>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/output/snake.svg" alt="contribution snake" />
+  </picture>
+</div>
 
 <br/>
 
@@ -82,10 +96,3 @@ I'm a student who enjoys learning by building. I'm currently exploring artificia
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="footer" />
 
 </div>
-
-<!--
-OPTIONAL: contribution snake (needs the snake.yml workflow from earlier, run once from the Actions tab)
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Udbhav-deva/Udbhav-deva/output/snake.svg" alt="snake" />
-</div>
--->
