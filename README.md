@@ -4,6 +4,8 @@ I'm a student who enjoys learning by building. I'm currently exploring
 artificial intelligence, machine learning, and software development,
 one project at a time.
 
+**[Explore my portfolio](https://udbhav-deva.github.io/)** · **[Read my Gen AI notes](https://udbhav-deva.github.io/Gen-AI/)**
+
 - 🧠 Learning about AI, machine learning, and generative AI
 - ☕ Practicing data structures and algorithms with Java
 - 🐍 Building and experimenting with Python projects
