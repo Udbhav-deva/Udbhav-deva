@@ -19,46 +19,29 @@
 
 <br/>
 
-## 👋 About me
+## About me
 
-I'm a student who enjoys learning by building. I'm currently exploring artificial intelligence, machine learning, and software development, one project at a time.
+I'm a computer science student at DIT University. I build machine learning tools in Python and play the keyboard. Those interests came together in CounterTone, where I wanted to turn a musical idea into notes I could edit and play.
 
-- 🧠 Learning about AI, machine learning, and generative AI
-- ☕ Practicing data structures and algorithms with Java
-- 🐍 Building and experimenting with Python projects
-- 🎹 Outside of coding, I enjoy exploring music and playing the keyboard
+## Selected projects
 
-<br/>
+### Handwritten Digit Recognition
 
-## 🛠️ Tech stack
+I trained a convolutional neural network on MNIST and built a Streamlit app that reads a single handwritten digit from an uploaded photo. OpenCV crops the digit, preserves its proportions, and centers it on a 28 × 28 canvas. The app shows that processed image alongside the prediction so you can see what the model actually received.
 
-<div align="center">
+[Training code](https://github.com/Udbhav-deva/handwritten-digit-recognition/blob/main/project/train.py) · [Image preprocessing and app](https://github.com/Udbhav-deva/handwritten-digit-recognition/blob/main/project/app.py)
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,dart,flutter,git,github,vscode&theme=dark" alt="skills" />
+### Retail Sales Forecasting
 
-<br/><br/>
+I used a UK retailer’s sales history to predict how many units it would sell the next day. I compared decision trees and random forests across three chronological validation windows. On the final 56-day test period, my selected random forest had **15.2% lower mean absolute error** than using sales from the same weekday a week earlier.
 
-<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Generative%20AI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Generative AI" />
-<img src="https://img.shields.io/badge/DSA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="DSA" />
+[Forecasting pipeline](https://github.com/Udbhav-deva/sales-forecasting-pipeline) · [Actual vs. predicted sales](https://github.com/Udbhav-deva/sales-forecasting-pipeline/blob/main/reports/forecast_comparison.png)
 
-</div>
+### CounterTone
 
-<br/>
+I built a Python arrangement assistant for the moment when I have a key and a mood in mind but haven’t written the parts yet. It retrieves examples from nine musical styles to guide a language model, then exports each instrument as a separate MIDI file. I can open the parts in FL Studio, change the notes, and choose the sounds myself.
 
-## 🚀 Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Smart Campus Nav**](https://github.com/Udbhav-deva/Smart-Campus-Nav-Prototype) | A campus navigation prototype that helps newcomers find their way around the university | Dart, Flutter |
-| [**Countertone**](https://github.com/Udbhav-deva/REPO-NAME) | An AI-assisted MIDI generator that produces per-instrument and combined MIDI files | Python |
-| [**Flaunt**](https://github.com/Udbhav-deva/Flaunt) | A music player in development | — |
-| [**community-git**](https://github.com/Udbhav-deva/community-git) | Add a one-line description | — |
-| [**NeetCode Submissions**](https://github.com/Udbhav-deva/neetcode-submissions) | My NeetCode problem solutions | Java |
-
-> More projects coming soon. 🔧
-
-<br/>
+[CounterTone project notes on my portfolio](https://udbhav-deva.github.io/#work)
 
 ## 🐍 Contribution snake
 
