@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="74" viewBox="0 0 50 74" role="img" aria-label="SQL">
+<title>SQL</title>
+<defs><linearGradient id="tile" x2="0%" y2="100%"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e8ecf4"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion:no-preference){.tile{animation:lift 3.6s ease-in-out -2.4s infinite}@keyframes lift{50%{transform:translateY(-2px)}}}</style>
+<g transform="translate(0 1)"><ellipse cx="25" cy="47" rx="16" ry="2.2" fill="#50576e" opacity=".21"/>
+<g class="tile"><rect x="3.5" y="4.5" width="43" height="41" rx="12" fill="#a7afc1"/><rect x="3.5" y="3.5" width="43" height="41" rx="12" fill="url(#tile)" stroke="#b9c2d2"/><svg  viewBox="0 0 24 24" x="10" y="9" width="30" height="30"><g fill="none" stroke="#337899" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></g></svg><text x="25" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#e6edf3">SQL</text></g></g></svg>
