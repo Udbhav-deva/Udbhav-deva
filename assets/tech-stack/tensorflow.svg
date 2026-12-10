@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="TensorFlow">
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="52" viewBox="0 0 50 52" role="img" aria-label="TensorFlow">
 <title>TensorFlow</title>
-<style>@media(prefers-reduced-motion:no-preference){.mark{animation:float 2.3s ease-in-out 0.30000000000000004s 2}@keyframes float{50%{transform:translateY(-2px)}}}</style>
-<g class="mark"><svg  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" x="7" y="7" width="66" height="66">
+<defs><linearGradient id="tile" x2="0%" y2="100%"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e8ecf4"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion:no-preference){.tile{animation:lift 3.6s ease-in-out -0.4s infinite}@keyframes lift{50%{transform:translateY(-2px)}}}</style>
+<ellipse cx="25" cy="47" rx="16" ry="2.2" fill="#50576e" opacity=".21"/>
+<g class="tile"><rect x="3.5" y="4.5" width="43" height="41" rx="12" fill="#a7afc1"/><rect x="3.5" y="3.5" width="43" height="41" rx="12" fill="url(#tile)" stroke="#b9c2d2"/><svg  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" x="10" y="9" width="30" height="30">
   <path d="m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z" fill="#ff6f00" />
-</svg></g>
-</svg>
+</svg></g></svg>
